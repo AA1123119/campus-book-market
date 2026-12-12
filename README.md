@@ -99,7 +99,7 @@ campus-book-market/
 
 | 位置 | 内容 |
 |---|---|
-| `docs/书适圈-项目实践报告.docx` / `.pdf` | 项目实践报告（A4，51 页，含 19 图 27 表） |
+| `docs/书适圈-项目实践报告.docx` / `.pdf` | 项目实践报告（A4，53 页，含 19 图 27 表） |
 | `docs/report.md` | 报告源文件（改完可重新导出） |
 | `docs/uml/*.puml` / `*.png` | 11 张 UML 图（PlantUML 源码 + 导出图） |
 | `docs/screenshots/` | 9 张系统运行截图 |
